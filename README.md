@@ -61,8 +61,8 @@ Personalized-Tracking-System/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd Personalized-Tracking-System
+git clone https://github.com/PraveenKumar090506/Pravz-Trac.git
+cd Pravz-Trac
 ```
 
 ### 2. Backend Setup
